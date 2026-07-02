@@ -1,0 +1,279 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.hero p {
+  color: #6b7280;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card h3 {
+  margin-top: 24px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+input[type='checkbox'] {
+  width: fit-content;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.structure {
+  margin-top: 20px;
+}
+
+.structure-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #f9fafb;
+}
+
+.structure-meta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.structure-text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.block-heading {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.block-table {
+  background: #ecfdf5;
+  border-color: #bbf7d0;
+}
+
+.block-image {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.block-page_break {
+  background: #f3f4f6;
+  border-style: dashed;
+}
+
+.drag-handle {
+  cursor: grab;
+  font-weight: 700;
+  color: #374151;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+.hint {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.tree-node {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: #ffffff;
+}
+
+.tree-node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+}
+
+.tree-children {
+  margin-left: 24px;
+  padding-left: 12px;
+  border-left: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.node-kind {
+  font-size: 12px;
+  color: #6b7280;
+  min-width: 60px;
+}
+
+.node-title-input {
+  flex: 1;
+}
+
+.small-button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #e5e7eb;
+  color: #111827;
+  font-size: 12px;
+}
+
+.small-button.danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.secondary-button {
+  margin-top: 16px;
+  background: #374151;
+}
+
+.node-title-static {
+  flex: 1;
+  color: #374151;
+  font-weight: 500;
+}
+
+.small-select {
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 12px;
+  background: white;
+}
+
+.tree-toolbar {
+  margin: 12px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+.node-title-button {
+  flex: 1;
+  text-align: left;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #111827;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.node-title-button:hover {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+}
+
+.modal-card {
+  width: min(720px, 100%);
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.28);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.modal-header h3 {
+  margin: 0;
+}
+
+.modal-close {
+  background: #e5e7eb;
+  color: #111827;
+  padding: 6px 12px;
+}
+
+.modal-card textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+

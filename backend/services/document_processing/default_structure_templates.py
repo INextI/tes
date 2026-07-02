@@ -1,0 +1,128 @@
+def get_default_vkr_structure_template() -> dict:
+    return {
+        "title": "Шаблон ВКР",
+        "nodes": [
+            {
+                "id": "toc",
+                "kind": "section",
+                "type": "heading",
+                "text": "СОДЕРЖАНИЕ",
+                "title": "СОДЕРЖАНИЕ",
+                "level": 1,
+                "role": "structural",
+                "children": [],
+            },
+            {
+                "id": "intro",
+                "kind": "section",
+                "type": "heading",
+                "text": "ВВЕДЕНИЕ",
+                "title": "ВВЕДЕНИЕ",
+                "level": 1,
+                "role": "structural",
+                "children": [
+                    {
+                        "id": "intro-p1",
+                        "kind": "block",
+                        "type": "paragraph",
+                        "text": "",
+                        "title": "Текст введения",
+                        "children": [],
+                    }
+                ],
+            },
+            {
+                "id": "chapter-1",
+                "kind": "section",
+                "type": "heading",
+                "text": "1 Первая глава",
+                "title": "1 Первая глава",
+                "level": 1,
+                "role": "chapter",
+                "children": [
+                    {
+                        "id": "chapter-1-section-1",
+                        "kind": "section",
+                        "type": "heading",
+                        "text": "1.1 Первый подраздел",
+                        "title": "1.1 Первый подраздел",
+                        "level": 2,
+                        "role": "section",
+                        "children": [],
+                    }
+                ],
+            },
+            {
+                "id": "chapter-2",
+                "kind": "section",
+                "type": "heading",
+                "text": "2 Вторая глава",
+                "title": "2 Вторая глава",
+                "level": 1,
+                "role": "chapter",
+                "children": [
+                    {
+                        "id": "chapter-2-section-1",
+                        "kind": "section",
+                        "type": "heading",
+                        "text": "2.1 Первый подраздел",
+                        "title": "2.1 Первый подраздел",
+                        "level": 2,
+                        "role": "section",
+                        "children": [],
+                    }
+                ],
+            },
+            {
+                "id": "chapter-3",
+                "kind": "section",
+                "type": "heading",
+                "text": "3 Третья глава",
+                "title": "3 Третья глава",
+                "level": 1,
+                "role": "chapter",
+                "children": [
+                    {
+                        "id": "chapter-3-section-1",
+                        "kind": "section",
+                        "type": "heading",
+                        "text": "3.1 Первый подраздел",
+                        "title": "3.1 Первый подраздел",
+                        "level": 2,
+                        "role": "section",
+                        "children": [],
+                    }
+                ],
+            },
+            {
+                "id": "conclusion",
+                "kind": "section",
+                "type": "heading",
+                "text": "ЗАКЛЮЧЕНИЕ",
+                "title": "ЗАКЛЮЧЕНИЕ",
+                "level": 1,
+                "role": "structural",
+                "children": [],
+            },
+            {
+                "id": "references",
+                "kind": "section",
+                "type": "heading",
+                "text": "СПИСОК ЛИТЕРАТУРЫ",
+                "title": "СПИСОК ЛИТЕРАТУРЫ",
+                "level": 1,
+                "role": "structural",
+                "children": [],
+            },
+            {
+                "id": "appendix-a",
+                "kind": "section",
+                "type": "heading",
+                "text": "ПРИЛОЖЕНИЕ А",
+                "title": "ПРИЛОЖЕНИЕ А",
+                "level": 1,
+                "role": "appendix",
+                "children": [],
+            },
+        ],
+    }

@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+.venv/
+dbg_script.py
+vkr.json
